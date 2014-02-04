@@ -1,0 +1,15 @@
+There is only 1 other known implementation of the draft PPSP protocol, embedded in the [tribler](http://tribler.org/) peer-to-peer suite.
+
+Here's how to run an end-to-end test using the swift binary. This particular config is taken from the [arno svn branch](http://svn.tribler.org/libswift/branches/arno/swift-umt-nchunksig/) of tribler.
+
+- packets are captured using ngrep, which supports the usual tcpdump style format
+- this can be imported directly into wireshark and other tools
+
+```shell
+# start packet capturing via ngrep
+sudo ngrep -xTtd lo0 -O /tmp/pcap.log port 7777
+# start the server first
+swift --file chairman_meow.png -l 0.0.0.0:7777  --debug &> /tmp/server.log
+swift --tracker 127.0.0.1:7777 --hash 66a10862baeebdff8462e745a2de18cf9ce11ae5 --debug &> /tmp/client.log
+```
+Swirl is not yet ready to replace the swift binary, but that's the plan.
