@@ -1,6 +1,6 @@
-There is only 1 other known implementation of the draft PPSP protocol, embedded in the [tribler](http://tribler.org/) peer-to-peer suite.
+There is only 1 other known implementation of the draft PPSP protocol, embedded in the [tribler](http://tribler.org/) peer-to-peer suite. The [official swift source](http://svn.tribler.org/libswift/) has a github mirror which is infrequently updated, but supports FreeBSD directly, which the current source does not yet.
 
-Here's how to run an end-to-end test using the swift binary. This particular config is taken from the [arno svn branch](http://svn.tribler.org/libswift/branches/arno/swift-umt-nchunksig/) of tribler.
+Here's how to run an end-to-end test using the swift binary:
 
 - packets are captured using ngrep, which supports the usual tcpdump style format
 - this can be imported directly into wireshark and other tools
