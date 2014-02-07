@@ -13,3 +13,10 @@ swift --file chairman_meow.png -l 0.0.0.0:7777  --debug &> /tmp/server.log
 swift --tracker 127.0.0.1:7777 --hash 66a10862baeebdff8462e745a2de18cf9ce11ae5 --debug &> /tmp/client.log
 ```
 Swirl is not yet ready to replace the swift binary, but that's the plan.
+
+
+the latest swift binary is usually running at `wintermute.skunkwerks.at:7777` and serves up the chairman in double-quick time:
+
+```shell
+swift --tracker wintermute.skunkwerks.at:7777 --hash 66a10862baeebdff8462e745a2de18cf9ce11ae5 --debug
+```
