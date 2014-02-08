@@ -6,9 +6,25 @@ FreeBSD 10.0 was chosen mainly because zfs is the only sane filesystem for serve
 
 # swirl
 
-clone the repo, and run `make`.
+Swirl has no external dependencies other than Erlang/OTP so rebar, git, and erlang are usually sufficient. The approach for linux or OSX should be pretty much the same.
+
+## FreeBSD 10
+
+You'll need to install the following packages:
+
+    pkg install curl erlang devel/rebar git
+
+And I usually include:
+
+    pkg install aria2 net/mosh scons subversion sudo zsh pz7ip \
+        pstree psearch rsync vim-lite tmux the_silver_searcher \
+        tree ngrep pcbsd-utils pkgconf couchdb
+
+clone the swirl repo, and run `make`.
 
 # tribler swift
+
+## FreeBSD 10
 
 Unfortunately, the tribler-based swift binary doesn't build directly on FreeBSD 10.0, as it is 100% clang-based now. Here's how:
 
@@ -31,11 +47,5 @@ Unfortunately, the tribler-based swift binary doesn't build directly on FreeBSD 
 You'll need to install the following packages:
 
     pkg install curl erlang devel/rebar git gmake libevent2
-
-And I usually require:
-
-    pkg install aria2 net/mosh scons subversion sudo zsh pz7ip \
-        pstree psearch rsync vim-lite tmux the_silver_searcher \
-        tree ngrep pcbsd-utils pkgconf couchdb
 
 swift can now be built with `gmake swift-static` for example.
