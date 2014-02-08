@@ -26,6 +26,7 @@ Unfortunately, the tribler-based swift binary doesn't build directly on FreeBSD 
     NO_FSCHG=
     WITHOUT_GCC=yes
     WITHOUT_GNU=yes
+    WITH_PKGNG=yes
 
 You'll need to install the following packages:
 
