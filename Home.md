@@ -24,9 +24,20 @@ clone the swirl repo, and run `make`.
 
 # tribler swift
 
+## Fedora 20
+
+You'll need the devel versions of both openssl and libevent2 packages, for older fedora versions, make sure you're not getting a version that's < 2.0 please.
+
+    sudo yum install -y libevent-devel openssl-devel
+    make swift-dynamic
+
+You now should have a working `swift` binary inside the git repo.
+
 ## FreeBSD 10
 
-Unfortunately, the tribler-based swift binary doesn't build directly on FreeBSD 10.0, as it is 100% clang-based now. Here's how:
+Unfortunately, the tribler-based swift binary doesn't build directly on FreeBSD 10.0, as it is 100% clang-based now. Clone the [maintained fork](https://github.com/skunkwerks/tribler) and check out the `ppsp-08` branch.
+
+Here's how:
 
 /etc/make.conf should contain:
 
