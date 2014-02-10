@@ -1,4 +1,4 @@
-There is only 1 other known implementation of the draft PPSP protocol, embedded in the [tribler](http://tribler.org/) peer-to-peer suite. The [official swift source](http://svn.tribler.org/libswift/) has a github mirror which is infrequently updated, but supports FreeBSD directly, which the current source does not yet.
+There is only 1 other known implementation of the draft PPSP protocol, embedded in the [tribler](http://tribler.org/) peer-to-peer suite. The [official swift source](http://svn.tribler.org/libswift/) doesn't support FreeBSD 10 directly, so there's a [maintained fork](https://github.com/skunkwerks/tribler) which does, off the `ppsp-08` branch.
 
 Here's how to run an end-to-end test using the swift binary:
 
