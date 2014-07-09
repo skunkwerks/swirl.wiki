@@ -1,4 +1,4 @@
-There is only 1 other known implementation of the draft PPSP protocol, embedded in the [tribler](http://tribler.org/) peer-to-peer suite. The [official swift source](http://svn.tribler.org/libswift/) doesn't support FreeBSD 10 directly, so there's a [maintained fork](https://github.com/skunkwerks/tribler) which does, off the `ppsp-08` branch.
+There is only 1 other known implementation of the draft PPSP protocol, embedded in the [tribler](http://tribler.org/) peer-to-peer suite. The [official swift source](http://github.com/libswift/libswift/) is waiting for a patch to be committed with FreeBSD 10+ support.
 
 Here's how to run an end-to-end test using the swift binary:
 
@@ -8,9 +8,9 @@ Here's how to run an end-to-end test using the swift binary:
 ```shell
 # start packet capturing via ngrep
 sudo ngrep -xTtd lo0 -O /tmp/pcap.log port 7777
-# start the server first
-swift --file chairman_meow.png -l 0.0.0.0:7777  --debug &> /tmp/server.log
-swift --tracker 127.0.0.1:7777 --hash 66a10862baeebdff8462e745a2de18cf9ce11ae5 --debug &> /tmp/client.log
+# start the server first using the m74 image
+swift --file ./test/data/m74.jpg -l 0.0.0.0:7777  --debug &> /tmp/server.log
+swift --tracker 127.0.0.1:7777 --hash c89800bfc82ed01ed6e3bfd5408c51274491f7d4 --debug &> /tmp/client.log
 ```
 Swirl is not yet ready to replace the swift binary, but that's the plan.
 
