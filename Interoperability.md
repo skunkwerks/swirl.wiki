@@ -17,5 +17,5 @@ Swirl is not yet ready to replace the swift binary, but that's the plan.
 The latest swift binary is usually running at `wintermute.skunkwerks.at:7777` and serves up the chairman in double-quick time:
 
 ```shell
-swift --tracker wintermute.skunkwerks.at:7777 --hash 66a10862baeebdff8462e745a2de18cf9ce11ae5 --debug
+swift --tracker wintermute.skunkwerks.at:7777 --hash c89800bfc82ed01ed6e3bfd5408c51274491f7d4 --debug
 ```
