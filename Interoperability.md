@@ -14,8 +14,8 @@ swift --tracker 127.0.0.1:7777 --hash c89800bfc82ed01ed6e3bfd5408c51274491f7d4 -
 ```
 Swirl is not yet ready to replace the swift binary, but that's the plan.
 
-The latest swift binary is usually running at `wintermute.skunkwerks.at:7777` and serves up the chairman in double-quick time:
+The latest swift binary is usually running at `wintermute.skunkwerks.at:7777` and serves up our favourite stellar cluster in double-quick time:
 
 ```shell
-swift --tracker wintermute.skunkwerks.at:7777 --hash c89800bfc82ed01ed6e3bfd5408c51274491f7d4 --debug
+swift --debug --progress --tracker wintermute.skunkwerks.at:7777 --hash c89800bfc82ed01ed6e3bfd5408c51274491f7d4 -o /tmp/
 ```
