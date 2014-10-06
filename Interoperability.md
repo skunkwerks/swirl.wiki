@@ -20,7 +20,7 @@ The latest swift binary is usually running at `wintermute.skunkwerks.at:7777` an
 swift --debug --progress --tracker wintermute.skunkwerks.at:7777 --hash c89800bfc82ed01ed6e3bfd5408c51274491f7d4 -o /tmp/
 ```
 
-Alternatively, you can run your own server that will hash and peer share any files in a given directory:
+You can also run your own server that will hash and peer share any files in a given directory:
 
 ```shell
 swift --dir /var/db/swift --listen 7777 --debug
