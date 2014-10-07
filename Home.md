@@ -59,7 +59,7 @@ You now should have a working `swift` binary inside the git repo.
 
 ## FreeBSD 10
 
-The libswift binary doesn't build directly on FreeBSD 10.0 without a small patch, as it is 100% clang-based now. Clone the [maintained fork](git://github.com/skunkwerks/libswift) and check out the `devel` branch. The patch is [awaiting acceptance](https://github.com/libswift/libswift/pull/55).
+The libswift binary doesn't build directly on FreeBSD 10.0 without a small patch, as it is 100% clang-based now. Clone the [maintained fork](https://github.com/skunkwerks/libswift) and check out the `devel` branch. The patch is [awaiting acceptance](https://github.com/libswift/libswift/pull/55).
 
     pkg install curl git gmake libevent2
     git clone git://github.com/skunkwerks/libswift devel
