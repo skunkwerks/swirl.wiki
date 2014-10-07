@@ -16,4 +16,4 @@ If you have traces from multiple endpoints (e.g. several peers) you can merge th
 
 # Interesting traces
 
-- [simple trace between two peers downloading a single hash](https://raw.githubusercontent.com/wiki/skunkwerks/swirl/traces/c89800bfc82ed01ed6e3bfd5408c51274491f7d4.pcap)
+- [simple trace between two peers downloading a single hash](https://raw.githubusercontent.com/wiki/skunkwerks/swirl/traces/c89800bfc82ed01ed6e3bfd5408c51274491f7d4.pcap) and in [erlang format](https://raw.githubusercontent.com/wiki/skunkwerks/swirl/traces/c89800bfc82ed01ed6e3bfd5408c51274491f7d4.erl)
