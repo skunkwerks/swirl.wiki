@@ -66,7 +66,8 @@ The libswift binary doesn't build directly on FreeBSD 10.0 without a small patch
     cd libswift
     gmake swift-static
 
-You now should have a working `swift` static binary inside the git repo.
+You now should have a working `swift` static binary inside the git repo. You may also want a compatible FreeBSD [rc.d/swift] script, to start/stop swift as a daemon. Save it as `/usr/local/etc/swift` as usual.
 
 [libswift]: http://libswift.org/
 [swirl]: http://swirl-project.org/
+[rc.d/swift]: https://raw.githubusercontent.com/wiki/skunkwerks/swirl/tools/FreeBSD_rc.d_swift
