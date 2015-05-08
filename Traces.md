@@ -35,7 +35,7 @@ In most cases we'll simply use the console as output so we can ignore the latter
 
 ## Processes
 
-As a lazy developer, I'll trace on all processes, both across and inside modules. If you compose your modules nicely, leaving out the `scope` tuple entirely, or `{scope, global}`, simply tracks the API calls across/between modules. `{pid, all}` takes alternative atoms `existing`, and `new` which should be obvious, or you can supply a list of specific pids.
+As a lazy developer, I'll trace on all processes, both across and inside modules. If you compose your modules nicely, leaving out the `scope` tuple entirely, or `{scope, global}`, simply tracks the API calls across/between modules. `{pid, all}` takes alternative atoms `existing`, and `new` which should be obvious, or you can supply a list of specific pids. Note that tracing will *only* be enabled for modules that have already been loaded into the VM - your code & apps must be present.
 
 ```erlang
 Options = [{pid, all}, {scope, local}].
