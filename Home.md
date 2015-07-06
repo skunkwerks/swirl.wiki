@@ -1,6 +1,6 @@
 # Overview
 
-`swirl` is developed on `Mac OS X 10.9` and `FreeBSD 10` in parallel, and when testing is set up, on common linux variants as well. The latest available Erlang/OTP release is used (currently at OTP 17.3), however any version since the 17.0 release should be compatible.
+`swirl` is developed on `Mac OS X 10.9` and `FreeBSD 10` in parallel, and tested against Ubuntu on travis-ci after each commit as well. The latest available Erlang/OTP release is used (currently at OTP 18.0.1), however any version since the 17.0 release should be compatible.
 
 FreeBSD 10.0 was chosen because zfs is the only prudent filesystem if your data is of any value to you, and it's got a great network stack under the hood.
 
