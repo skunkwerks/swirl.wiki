@@ -1,4 +1,4 @@
-There is only 1 other known implementation of the draft PPSP protocol, embedded in the [tribler](http://tribler.org/) peer-to-peer suite. The [official swift source](http://github.com/libswift/libswift/) is waiting for a patch to be committed with FreeBSD 10+ support, but builds on all common unix platforms without issue normally.
+There is only 1 other known implementation of the draft PPSP protocol, embedded in the [tribler](http://tribler.org/) peer-to-peer suite. The [official swift source](http://github.com/libswift/libswift/) should support all common UNIX and Windows platforms out of the box.
 
 Here's how to run an end-to-end test using the swift binary:
 
