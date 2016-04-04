@@ -2,8 +2,8 @@
 
 Typically you'll use [ngrep](http://ngrep.sourceforge.net/) to capture packets. You'll need to ensure the correct interface & ports are chosen, and then 
 
-    sudo ngrep -texd en0 port 7777 -O useful-name-0the0hash0.pcap &
-    swift --debug --progress --tracker server:7777 --hash 0the0hash0 -o /tmp/
+    sudo ngrep -texd en0 port 7777 -O output.pcap &
+    swift --debug --progress --tracker server:7777 --hash 00alreadyhashed00 -o /tmp/
     sudo kill ngrep
 
 You can use [wireshark](https://www.wireshark.org) to view these traces at your leisure.
@@ -35,10 +35,10 @@ In most cases we'll simply use the console as output so we can ignore the latter
 
 ## Processes
 
-As a lazy developer, I'll trace on all processes, both across and inside modules. If you compose your modules nicely, leaving out the `scope` tuple entirely, or `{scope, global}`, simply tracks the API calls across/between modules. `{pid, all}` takes alternative atoms `existing`, and `new` which should be obvious, or you can supply a list of specific pids. Note that tracing will *only* be enabled for modules that have already been loaded into the VM - your code & apps must be present.
+As a lazy developer, I'll trace on all processes, both across and inside modules. If you compose your modules nicely, leaving out the `scope` tuple entirely, or `{scope, global}`, simply tracks the API calls across/between modules. `{pid, all}` takes alternative atoms `existing`, and `new` which should be obvious, or you can supply a list of specific pids. Note that tracing will *only* be enabled for modules that have already been loaded into the VM - your code & apps must be present. `return` and `stack` are the return value, assuming the function didn't crash, and the stack backtrace.
 
 ```erlang
-Options = [{pid, all}, {scope, local}].
+Options = [{pid, all}, {scope, local}, stack, return].
 ```
 
 ## What You Want??
@@ -48,6 +48,8 @@ I typically want to see return values from functions:
 ```erlang
 Stack = fun(_) -> return_trace() end.
 ```
+
+NB for elixir use `fn x -> :recon.return_trace end`.
 
 And also a list of modules I'm interested in. To keep things simple I use a list of the modules themselves and assume I'm tracing all functions within that module. Refer to [recon] docs for more
 complicated specifications & adjust to taste.
